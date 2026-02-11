@@ -1,0 +1,16 @@
+{
+  "name": "ekacari",
+  "description": "Personal Claude Code plugin marketplace — wander alone like a rhinoceros horn",
+  "owner": { "name": "Toshiki Matsukuma" },
+  "plugins": [
+    {
+      "name": "career-pipeline",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/blueglasses1995/career-pipeline.git"
+      },
+      "version": "1.0.0",
+      "description": "Record work experiences, build queryable knowledge, and render CVs"
+    }
+  ]
+}
